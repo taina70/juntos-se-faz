@@ -1,0 +1,15 @@
+# Dependências
+node_modules/
+
+# Variáveis de ambiente
+.env
+.env.local
+
+# Banco de dados
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
